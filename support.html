@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Immelmann — Support</title>
-<style>
-:root { --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --accent:#0a66c2; }
-@media (prefers-color-scheme: dark) { :root { --bg:#111214; --fg:#f2f2f4; --muted:#a1a1a6; --accent:#5ea8ff; } }
-body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
-h1 { font-size: 30px; margin: 0 0 4px; } h2 { font-size: 20px; margin: 32px 0 8px; }
-.muted { color: var(--muted); } a { color: var(--accent); }
-nav { margin-bottom: 28px; } nav a { margin-right: 16px; }
-</style>
+<title>Immelmann Support</title>
+<meta name="description" content="Get help with Immelmann, the pilot logbook app by Immelmann LLC.">
+<link rel="canonical" href="https://immelmannapp.com/support.html">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<nav><a href="index.html">Privacy Policy</a><a href="support.html">Support</a></nav>
+<body class="doc">
+<header class="top wrap">
+  <a class="brand" href="index.html"><img src="img/icon.webp" width="36" height="36" alt="">Immelmann</a>
+  <nav aria-label="Main"><a href="privacy.html">Privacy policy</a><a href="support.html" aria-current="page">Support</a></nav>
+</header>
+<main id="main">
 <h1>Immelmann Support</h1>
 <p>Questions, bug reports or a form the app can't read? Email
 <a href="mailto:support@immelmannapp.com">support@immelmannapp.com</a>.</p>
@@ -37,5 +37,14 @@ the Department of Defense, the FAA or any airline. You are responsible for the a
 your logbook: check imported entries against your source records.</p>
 <p class="muted">&copy; 2026 Immelmann LLC</p>
 </main>
+<footer>
+  <div class="wrap">
+    <p class="brand"><img src="img/icon.webp" width="30" height="30" alt="">Immelmann LLC</p>
+    <p>Immelmann is an independent app published by Immelmann LLC, a Colorado limited liability company. It is not affiliated with or endorsed by the U.S. Air Force, the Department of Defense, the FAA or any airline.</p>
+    <p>Checkride and airline requirements change, so confirm them against the current regulation and each airline&rsquo;s own instructions. You are responsible for the accuracy of your logbook: check imported flights against your source records.</p>
+    <p class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:support@immelmannapp.com">support@immelmannapp.com</a></p>
+    <p>&copy; 2026 Immelmann LLC</p>
+  </div>
+</footer>
 </body>
 </html>
