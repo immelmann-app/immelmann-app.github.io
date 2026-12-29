@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Immelmann works</title>
+<meta name="description" content="How Immelmann, the pilot logbook app, gets from your flight records to a finished logbook, all on your phone.">
+<link rel="canonical" href="https://immelmannapp.com/how-it-works.html">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main">
+<div class="sky">
+<header class="top wrap">
+  <a class="brand" href="index.html"><img src="img/icon.webp" width="36" height="36" alt="">Immelmann</a>
+  <nav aria-label="Main"><a href="how-it-works.html" aria-current="page">How it works</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+</header>
+  <div class="wrap intro">
+    <h1>From flight records to logbook</h1>
+    <p>Immelmann reads your records with an algorithm that runs on your phone. Here is what happens, step by step.</p>
+  </div>
+</div>
+
+<section class="wrap how">
+  <div>
+    <ol class="steps">
+      <li><h2>You choose your records</h2><p>Pick your Air Force flight record PDFs from your phone. One has your flight times, and the other has your routes.</p></li>
+      <li><h2>The app reads them</h2><p>It finds each row and column, and picks out the dates, times, aircraft, routes and landings.</p></li>
+      <li><h2>It matches the two</h2><p>It pairs each sortie in one record with the same sortie in the other, so a flight gets both its times and its route.</p></li>
+      <li><h2>You check the result</h2><p>You see how many flights are ready to log. If the app can&rsquo;t read something, it flags that flight and tells you why. Open any flight and change what&rsquo;s wrong.</p></li>
+      <li><h2>You log the flights</h2><p>They join your logbook, and your totals are worked out on your phone. Import the same records again later and nothing gets counted twice.</p></li>
+    </ol>
+    <p class="pro">Importing and scanning are included in Immelmann Pro.</p>
+  </div>
+  <div class="pair">
+    <div class="phone "><img src="img/import-check.webp" srcset="img/import-check-500.webp 500w, img/import-check.webp 660w" sizes="(max-width: 900px) 42vw, 246px" width="660" height="1434" alt="The import check: 12 flights ready to log, 15.1 hours and 33 landings, with 1 flight to look at." fetchpriority="high"></div>
+    <div class="phone "><img src="img/import-done.webp" srcset="img/import-done-500.webp 500w, img/import-done.webp 660w" sizes="(max-width: 900px) 42vw, 246px" width="660" height="1434" alt="The confirmation: 12 flights logged, 15.1 hours added to your logbook." fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="night">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>An algorithm, not a chatbot</h2>
+        <p>Reading your PDFs comes down to rules: where each column sits, what it can hold, and which rows belong to the same sortie. A scanned page is turned into text on your phone first. For handwriting, the iPhone app has a small reader of its own, trained to recognize handwritten numbers and letters. It is built into the app and runs on your phone.</p>
+      </div>
+      <div>
+        <h2>Nothing is sent away to be read</h2>
+        <p>We never send your records to OpenAI, Anthropic or any other cloud service, and we never use them to train AI. When the app isn&rsquo;t sure of something, it asks you to check it.</p>
+      </div>
+    </div>
+    <p class="fine"><a href="privacy.html">Read the privacy policy</a></p>
+  </div>
+</section>
+
+<section class="wrap others">
+  <h2>No military records?</h2>
+  <div class="two">
+    <div><svg class="tile" viewBox="-5 -5 34 34" aria-hidden="true" focusable="false"><path d="M7 2h11.500A1.500 1.500 0 0 1 20 3.500V17.300H7.300a1.350 1.350 0 0 0 0 2.700H20V20.500A1.500 1.500 0 0 1 18.500 22H7.200A3.200 3.200 0 0 1 4 18.800V5a3 3 0 0 1 3-3z"/><path class="cut" d="M8.300 4.800v9.700"/></svg><h3>Scan your paper logbook</h3><p>On iPhone, take photos of your pages. The app finds the rows and columns and fills in what it can read. You check each row next to its picture and fix the rest. It doesn&rsquo;t know every logbook layout yet. For the ones it doesn&rsquo;t, you type the flights in next to the photo.</p></div>
+    <div><svg class="tile" viewBox="-5 -5 34 34" aria-hidden="true" focusable="false"><path d="M2.500 13.600h5.200c.6 2 2.200 3.200 4.300 3.200s3.700-1.200 4.300-3.200h5.200v5.200a2.700 2.700 0 0 1-2.700 2.700H5.200a2.700 2.700 0 0 1-2.700-2.700z"/><path class="line" d="M3.500 13.500 6.700 7.400M20.500 13.500 17.300 7.400M12 2.600v9.200M8.700 8.700l3.300 3.300 3.300-3.300"/></svg><h3>Import from another logbook app</h3><p>Choose the CSV or Excel file it exports. If the app doesn&rsquo;t know that kind of file, you match its columns yourself. You check the columns before anything is added.</p></div>
+  </div>
+  <p class="small">Support for Navy and Army records is coming soon. The screens are from the iPhone app, and every flight shown is made up.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="brand"><img src="img/icon.webp" width="30" height="30" alt="">Immelmann LLC</p>
+    <p>Immelmann is an independent app published by Immelmann LLC, a Colorado limited liability company. It is not affiliated with or endorsed by the U.S. Air Force, the Department of Defense, the FAA or any airline.</p>
+    <p>Checkride and airline requirements change, so confirm them against the current regulation and each airline&rsquo;s own instructions. You are responsible for the accuracy of your logbook: check imported flights against your source records.</p>
+    <p class="links"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:support@immelmannapp.com">support@immelmannapp.com</a></p>
+    <p>&copy; 2026 Immelmann LLC</p>
+  </div>
+</footer>
+</body>
+</html>
